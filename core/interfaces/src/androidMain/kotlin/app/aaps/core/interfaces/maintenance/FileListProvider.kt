@@ -21,6 +21,7 @@ interface FileListProvider : PrefsFileInfo {
     /** Creates the empty settings file [name], from [newPreferenceFileName]. Null if the folder cannot be written. */
     fun newPreferenceFile(name: String): DocumentFile?
     fun newExportCsvFile(): DocumentFile?
+    fun newExportDatabaseFile(): DocumentFile?
     fun newCwfFile(filename: String, withDate: Boolean = true): DocumentFile?
 
     fun ensureResultDirExists(): File
