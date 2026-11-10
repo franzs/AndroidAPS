@@ -111,4 +111,8 @@
     <string name="google_drive_download_error">Hiba a fájl letöltésekor: %1$s</string>
     <string name="google_drive_authorized">Google Drive hitelesítve</string>
     <string name="google_drive_reauth_required">Törölje a beállításokat, és hitelesítse újra a Google Drive-ot</string>
+    <string name="database_export_started">Adatbázis exportálása folyamatban. Ez néhány percig is eltarthat.</string>
+    <string name="database_exported">Az adatbázis exportálva ide: %1$s</string>
+    <string name="database_export_failed">Az adatbázis exportálása sikertelen</string>
+    <string name="database_export_no_space">Nincs elég szabad hely a telefonon az adatbázis exportálásához</string>
 </resources>

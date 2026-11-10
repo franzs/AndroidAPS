@@ -111,4 +111,8 @@
     <string name="google_drive_download_error">حدث خطأ أثناء تنزيل الملف: %1$s</string>
     <string name="google_drive_authorized">تم التصريح باستخدام Google Drive.</string>
     <string name="google_drive_reauth_required">يرجى مسح الإعدادات وإعادة التصريح باستخدام Google Drive.</string>
+    <string name="database_export_started">جارٍ تصدير قاعدة البيانات. قد يستغرق ذلك بضع دقائق.</string>
+    <string name="database_exported">تم تصدير قاعدة البيانات إلى %1$s</string>
+    <string name="database_export_failed">فشل تصدير قاعدة البيانات</string>
+    <string name="database_export_no_space">لا توجد مساحة كافية على الهاتف لتصدير قاعدة البيانات</string>
 </resources>

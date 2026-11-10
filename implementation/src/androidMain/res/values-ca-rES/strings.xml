@@ -111,4 +111,8 @@
     <string name="google_drive_download_error">Error en descarregar el fitxer: %1$s</string>
     <string name="google_drive_authorized">Google Drive autoritzat</string>
     <string name="google_drive_reauth_required">Esborreu la configuració i torneu a autoritzar Google Drive</string>
+    <string name="database_export_started">S\'està exportant la base de dades. Això pot trigar uns minuts.</string>
+    <string name="database_exported">Base de dades exportada a %1$s</string>
+    <string name="database_export_failed">Ha fallat l\'exportació de la base de dades</string>
+    <string name="database_export_no_space">No hi ha prou espai lliure al telèfon per exportar la base de dades</string>
 </resources>

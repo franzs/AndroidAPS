@@ -111,4 +111,8 @@
     <string name="google_drive_download_error">Fout bij downloaden van bestand: %1$s</string>
     <string name="google_drive_authorized">Google Drive geautoriseerd</string>
     <string name="google_drive_reauth_required">Wis instellingen en autoriseer Google Drive opnieuw</string>
+    <string name="database_export_started">Database wordt geëxporteerd. Dit kan enkele minuten duren.</string>
+    <string name="database_exported">Database geëxporteerd naar %1$s</string>
+    <string name="database_export_failed">Exporteren van de database mislukt</string>
+    <string name="database_export_no_space">Onvoldoende vrije ruimte op de telefoon om de database te exporteren</string>
 </resources>

@@ -111,4 +111,8 @@
     <string name="google_drive_download_error">Fejl ved download af fil: %1$s</string>
     <string name="google_drive_authorized">Google Drive er godkendt</string>
     <string name="google_drive_reauth_required">Ryd indstillingerne, og godkend Google Drive igen</string>
+    <string name="database_export_started">Eksporterer databasen. Det kan tage nogle minutter.</string>
+    <string name="database_exported">Databasen er eksporteret til %1$s</string>
+    <string name="database_export_failed">Eksport af databasen mislykkedes</string>
+    <string name="database_export_no_space">Der er ikke nok ledig plads på telefonen til at eksportere databasen</string>
 </resources>
