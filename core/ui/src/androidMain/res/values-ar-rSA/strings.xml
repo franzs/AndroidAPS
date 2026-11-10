@@ -1200,4 +1200,6 @@
     <string name="prefs_range_title">نطاق العرض البياني</string>
     <string name="pump_stopped_bolus" comment="%1$s=insulin given, with unit. Example: 0.30 U">أوقفت المضخة الجرعة بعد %1$s. تحقق من المضخة قبل الجرعة التالية.</string>
     <string name="secrets_not_protected">لم يتم العثور على مخزن مفاتيح للنظام على هذا الكمبيوتر. المفاتيح التي تحمي إعداداتك واقترانك بالجهاز الرئيسي محفوظة في ملفات بجانب البيانات، لذا فإن أي شخص يحصل على نسخة من ملفاتك يحصل عليها أيضًا. في نظام Linux، قم بتثبيت وتشغيل مدير مفاتيح keyring (مثل GNOME Keyring أو KWallet)، ثم شغّل AAPS مرة أخرى.</string>
+    <string name="export_database">تصدير قاعدة البيانات</string>
+    <string name="maintenance_export_database_desc">حفظ نسخة من قاعدة البيانات كاملة كملف zip في مجلد exports. قد يستغرق ذلك بضع دقائق.</string>
 </resources>

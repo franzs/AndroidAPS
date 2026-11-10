@@ -111,4 +111,8 @@
     <string name="google_drive_download_error">Greška pri preuzimanju datoteke: %1$s</string>
     <string name="google_drive_authorized">Google Drive je autorizovan</string>
     <string name="google_drive_reauth_required">Obrišite podešavanja i ponovo autorizujte Google Drive</string>
+    <string name="database_export_started">Izvoz baze podataka je u toku. Ovo može potrajati nekoliko minuta.</string>
+    <string name="database_exported">Baza podataka je izvezena u %1$s</string>
+    <string name="database_export_failed">Izvoz baze podataka nije uspeo</string>
+    <string name="database_export_no_space">Nema dovoljno slobodnog prostora na telefonu za izvoz baze podataka</string>
 </resources>

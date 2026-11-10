@@ -1212,4 +1212,6 @@
     <string name="prefs_range_title">Megjelenítési tartomány</string>
     <string name="pump_stopped_bolus" comment="%1$s=insulin given, with unit. Example: 0.30 U">A pumpa %1$s beadása után leállította a bólust. A következő bólus előtt ellenőrizze a pumpát.</string>
     <string name="secrets_not_protected">Ezen a számítógépen nem található rendszerkulcstár. A beállításait és a fő eszközzel való párosítást védő kulcsok az adatok mellett, fájlokban vannak tárolva, így aki másolatot kap a fájljairól, azokat is megkapja. Linuxon telepítsen és indítson el egy kulcstartót (például GNOME Keyring vagy KWallet), majd indítsa újra az AAPS-t.</string>
+    <string name="export_database">Adatbázis exportálása</string>
+    <string name="maintenance_export_database_desc">A teljes adatbázis másolatának mentése zip fájlként az exports mappába. Ez néhány percig is eltarthat.</string>
 </resources>

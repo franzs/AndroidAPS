@@ -1212,4 +1212,6 @@
     <string name="prefs_range_title">Område for visualisering</string>
     <string name="pump_stopped_bolus" comment="%1$s=insulin given, with unit. Example: 0.30 U">Pumpen stoppede bolussen efter %1$s. Kontroller pumpen før næste bolus.</string>
     <string name="secrets_not_protected">Der blev ikke fundet et nøglelager i systemet på denne computer. Nøglerne, der beskytter dine indstillinger og parringen med hovedenheden, gemmes i filer ved siden af dataene, så alle, der får en kopi af dine filer, får dem også. På Linux skal du installere og starte en nøglering (f.eks. GNOME Keyring eller KWallet) og derefter starte AAPS igen.</string>
+    <string name="export_database">Eksporter database</string>
+    <string name="maintenance_export_database_desc">Gem en kopi af hele databasen som en zip-fil i mappen exports. Det kan tage nogle minutter.</string>
 </resources>

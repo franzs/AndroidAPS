@@ -1212,4 +1212,6 @@
     <string name="prefs_range_title">Rang de visualització</string>
     <string name="pump_stopped_bolus" comment="%1$s=insulin given, with unit. Example: 0.30 U">La bomba ha aturat el bolus després de %1$s. Comproveu la bomba abans del proper bolus.</string>
     <string name="secrets_not_protected">No s\'ha trobat cap magatzem de claus del sistema en aquest ordinador. Les claus que protegeixen la vostra configuració i l\'emparellament amb el telèfon principal es guarden en fitxers al costat de les dades, de manera que qualsevol que obtingui una còpia dels vostres fitxers també les obté. A Linux, instal·leu i inicieu un anell de claus (keyring, per exemple GNOME Keyring o KWallet) i després torneu a iniciar AAPS.</string>
+    <string name="export_database">Exporta la base de dades</string>
+    <string name="maintenance_export_database_desc">Desa una còpia de tota la base de dades com a fitxer zip a la carpeta exports. Això pot trigar uns minuts.</string>
 </resources>

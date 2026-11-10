@@ -111,4 +111,8 @@
     <string name="google_drive_download_error">Fehler beim Herunterladen der Datei: %1$s</string>
     <string name="google_drive_authorized">Google Drive autorisiert</string>
     <string name="google_drive_reauth_required">Bitte lösche die Einstellungen und autorisiere Google Drive erneut</string>
+    <string name="database_export_started">Datenbank wird exportiert. Das kann einige Minuten dauern.</string>
+    <string name="database_exported">Datenbank exportiert nach %1$s</string>
+    <string name="database_export_failed">Datenbank-Export fehlgeschlagen</string>
+    <string name="database_export_no_space">Nicht genug freier Speicher auf dem Telefon für den Datenbank-Export</string>
 </resources>
