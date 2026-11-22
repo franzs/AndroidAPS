@@ -18,6 +18,7 @@ import app.aaps.implementation.maintenance.cloud.CloudStorageManager
 import app.aaps.implementation.maintenance.formats.EncryptedPrefsFormat
 import app.aaps.shared.tests.TestBaseWithProfile
 import com.google.common.truth.Truth.assertThat
+import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.awaitCancellation
 import kotlinx.coroutines.test.runTest
 import org.junit.jupiter.api.BeforeEach
@@ -52,6 +53,8 @@ class ImportExportPrefsImplExportTest : TestBaseWithProfile() {
     @Mock lateinit var storage: Storage
     @Mock lateinit var cryptoUtil: CryptoUtil
     @Mock lateinit var applier: PreferenceImportApplier
+    @Mock lateinit var appScope: CoroutineScope
+    @Mock lateinit var databaseImporter: DatabaseImporter
 
     private lateinit var sut: ImportExportPrefsImpl
 
@@ -59,8 +62,8 @@ class ImportExportPrefsImplExportTest : TestBaseWithProfile() {
     fun setUp() {
         sut = ImportExportPrefsImpl(
             aapsLogger, rh, sp, preferences, config, persistenceLayer, rxBus, exportPasswordDataStore, encryptedPrefsFormat,
-            prefFileList, dateUtil, uiInteraction, context, dataInbox, activePlugin, cloudStorageManager,
-            userEntryPresentationHelper, storage, cryptoUtil, applier
+            prefFileList, dateUtil, uiInteraction, context, dataInbox, activePlugin, appScope, cloudStorageManager,
+            userEntryPresentationHelper, storage, cryptoUtil, applier, databaseImporter
         )
         whenever(rh.gs(any<Int>())).thenReturn("msg")
         // Local only, and no stored password, so the dialogs would show.

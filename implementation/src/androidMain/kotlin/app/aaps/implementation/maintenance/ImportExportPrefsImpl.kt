@@ -17,6 +17,7 @@ import app.aaps.core.data.ue.Sources
 import app.aaps.core.interfaces.InterfacesStrings
 import app.aaps.core.interfaces.configuration.Config
 import app.aaps.core.interfaces.db.PersistenceLayer
+import app.aaps.core.interfaces.di.ApplicationScope
 import app.aaps.core.interfaces.logging.AAPSLogger
 import app.aaps.core.interfaces.logging.LTag
 import app.aaps.core.interfaces.maintenance.ExportConfig
@@ -72,7 +73,9 @@ import dev.zacsweers.metro.ContributesBinding
 import dev.zacsweers.metro.Inject
 import dev.zacsweers.metro.SingleIn
 import kotlinx.coroutines.CancellationException
+import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
 import kotlinx.coroutines.withTimeoutOrNull
 import kotlinx.serialization.SerializationException
@@ -115,11 +118,13 @@ class ImportExportPrefsImpl(
     private val context: Context,
     private val dataInbox: DataInbox,
     private val activePlugin: ActivePlugin,
+    @ApplicationScope private val appScope: CoroutineScope,
     private val cloudStorageManager: CloudStorageManager,
     private val userEntryPresentationHelper: UserEntryPresentationHelper,
     private val storage: Storage,
     private val cryptoUtil: CryptoUtil,
-    private val applier: PreferenceImportApplier
+    private val applier: PreferenceImportApplier,
+    private val databaseImporter: DatabaseImporter
 ) : ImportExportPrefs {
 
     /**
@@ -825,6 +830,14 @@ class ImportExportPrefsImpl(
         )
     }
 
+    override val canImportDatabase: Boolean get() = true
+
+    override suspend fun newestDatabaseExport(): String? = databaseImporter.databaseExports().firstOrNull()?.name
+
+    override fun importDatabase(fileName: String) {
+        appScope.launch { databaseImporter.import(fileName) }
+    }
+
     /**
      * Copies the whole database into the exports folder as a zip file.
      *
@@ -908,8 +921,6 @@ class ImportExportPrefsImpl(
 
             const val WORK_NAME = "database-export"
 
-            /** The name the app opens its database with (`DatabaseConfig.PRODUCTION`), kept here to avoid a module dependency. */
-            private const val DATABASE_FILE_NAME = "androidaps.db"
             private const val FREE_SPACE_MARGIN = 100L * 1024 * 1024
             private const val BUFFER_SIZE = 1024 * 1024
         }
