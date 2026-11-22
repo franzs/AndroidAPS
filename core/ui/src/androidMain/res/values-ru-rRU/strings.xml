@@ -1220,4 +1220,8 @@
     <string name="secrets_not_protected">На этом компьютере не найдено системное хранилище ключей. Ключи, которые защищают ваши настройки и сопряжение с основным телефоном, хранятся в файлах рядом с данными, поэтому любой, кто получит копию ваших файлов, получит и их. В Linux установите и запустите связку ключей (например, GNOME Keyring или KWallet), затем снова запустите AAPS.</string>
     <string name="export_database">Экспорт базы данных</string>
     <string name="maintenance_export_database_desc">Сохранить копию всей базы данных в виде zip-файла в папке exports. Это может занять несколько минут.</string>
+    <string name="import_database">Импорт базы данных</string>
+    <string name="maintenance_import_database_desc">Заменить все данные на этом телефоне самым новым экспортом базы данных из папки exports. После этого AAPS перезапустится.</string>
+    <string name="database_import_none_found">В папке exports не найден экспорт базы данных</string>
+    <string name="database_import_confirm">Заменить все данные на этом телефоне файлом %1$s?\n\nВсё, что произошло после экспорта, будет отсутствовать, в том числе инсулин и углеводы. После этого AAPS перезапустится.</string>
 </resources>

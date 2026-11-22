@@ -1214,4 +1214,8 @@
     <string name="secrets_not_protected">Ezen a számítógépen nem található rendszerkulcstár. A beállításait és a fő eszközzel való párosítást védő kulcsok az adatok mellett, fájlokban vannak tárolva, így aki másolatot kap a fájljairól, azokat is megkapja. Linuxon telepítsen és indítson el egy kulcstartót (például GNOME Keyring vagy KWallet), majd indítsa újra az AAPS-t.</string>
     <string name="export_database">Adatbázis exportálása</string>
     <string name="maintenance_export_database_desc">A teljes adatbázis másolatának mentése zip fájlként az exports mappába. Ez néhány percig is eltarthat.</string>
+    <string name="import_database">Adatbázis importálása</string>
+    <string name="maintenance_import_database_desc">A telefonon lévő összes adat cseréje az exports mappában lévő legújabb adatbázis-exportra. Az AAPS ezután újraindul.</string>
+    <string name="database_import_none_found">Az exports mappában nem található adatbázis-export</string>
+    <string name="database_import_confirm">Lecseréli a telefonon lévő összes adatot erre: %1$s?\n\nMinden, ami az exportálás után történt, hiányozni fog, az inzulin és a szénhidrát is. Az AAPS ezután újraindul.</string>
 </resources>
