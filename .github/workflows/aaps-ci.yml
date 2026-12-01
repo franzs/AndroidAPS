@@ -6,11 +6,12 @@ on:
       tagName:
         description: 'Select AAPS Version'
         required: true
-        default: '4.0.2'
+        default: '4.0.1-database-import'
         type: choice
         options:
           # ── 4.0.x (JDK 21) ──────────────────────────────
           - 4.0.2
+          - 4.0.1-database-import
           - 4.0.1
           - 4.0.0
           # ── 3.4.x (JDK 21) ──────────────────────────────
