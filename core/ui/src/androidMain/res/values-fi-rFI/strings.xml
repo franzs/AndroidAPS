@@ -1212,4 +1212,10 @@
     <string name="prefs_range_title">Näytettävä alue</string>
     <string name="pump_stopped_bolus" comment="%1$s=insulin given, with unit. Example: 0.30 U">Pumppu pysäytti boluksen, kun %1$s oli annettu. Tarkista pumppu ennen seuraavaa bolusta.</string>
     <string name="secrets_not_protected">Tästä tietokoneesta ei löytynyt järjestelmän avainsäilöä. Avaimet, jotka suojaavat asetuksesi ja pariliitoksen masterin kanssa, säilytetään tiedostoissa tietojen vieressä, joten jokainen, joka saa kopion tiedostoistasi, saa myös ne. Linuxissa asenna ja käynnistä avainnippu (esimerkiksi GNOME Keyring tai KWallet) ja käynnistä sitten AAPS uudelleen.</string>
+    <string name="export_database">Vie tietokanta</string>
+    <string name="maintenance_export_database_desc">Tallenna kopio koko tietokannasta zip-tiedostona exports-kansioon. Tämä voi kestää muutaman minuutin.</string>
+    <string name="import_database">Tuo tietokanta</string>
+    <string name="maintenance_import_database_desc">Korvaa kaikki tämän puhelimen tiedot exports-kansion uusimmalla tietokannan viennillä. AAPS käynnistyy sen jälkeen uudelleen.</string>
+    <string name="database_import_none_found">Exports-kansiosta ei löytynyt tietokannan vientiä</string>
+    <string name="database_import_confirm" comment="%1$s=file name. Example: 2026-11-09_222557_androidaps.db.zip">Korvataanko kaikki tämän puhelimen tiedot tiedostolla %1$s?\n\nKaikki viennin jälkeen tapahtunut puuttuu, myös insuliini ja hiilihydraatit. AAPS käynnistyy sen jälkeen uudelleen.</string>
 </resources>

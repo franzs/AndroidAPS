@@ -111,4 +111,15 @@
     <string name="google_drive_download_error">Virhe tiedoston latauksessa: %1$s</string>
     <string name="google_drive_authorized">Google Drive valtuutettu</string>
     <string name="google_drive_reauth_required">Tyhjennä asetukset ja valtuuta Google Drive uudelleen</string>
+    <string name="database_export_started">Tietokantaa viedään. Tämä voi kestää muutaman minuutin.</string>
+    <string name="database_exported" comment="%1$s=file name. Example: 2026-11-09_143000_androidaps.db.zip">Tietokanta viety tiedostoon %1$s</string>
+    <string name="database_export_failed">Tietokannan vienti epäonnistui</string>
+    <string name="database_export_no_space">Puhelimessa ei ole tarpeeksi vapaata tilaa tietokannan vientiin</string>
+    <string name="database_import_started">Tietokantaa tuodaan. Tämä voi kestää muutaman minuutin. AAPS käynnistyy sen jälkeen uudelleen.</string>
+    <string name="database_import_not_found" comment="%1$s=file name. Example: 2026-11-09_222557_androidaps.db.zip">Tiedostoa %1$s ei löytynyt exports-kansiosta</string>
+    <string name="database_import_not_an_export">Tiedosto ei ole tietokannan vienti</string>
+    <string name="database_import_damaged">Tiedoston tietokanta on vioittunut</string>
+    <string name="database_import_other_version">Tietokannan vienti on tehty toisella AAPS-versiolla. Molemmissa puhelimissa on oltava sama AAPS-versio.</string>
+    <string name="database_import_no_space">Puhelimessa ei ole tarpeeksi vapaata tilaa tietokannan tuontiin</string>
+    <string name="database_import_failed">Tietokannan tuonti epäonnistui</string>
 </resources>
